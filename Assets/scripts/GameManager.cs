@@ -1,152 +1,183 @@
 using TMPro;
 using UnityEngine;
-using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+
+public enum EstadoJuego { Jugando, Pausa, Victoria, Derrota }
 
 public class GameManager : MonoBehaviour
 {
-    [Header("Jugador")]
-    [SerializeField] private VidaJugador vidaJugador;
-    [SerializeField] private Arma arma;
-    [SerializeField] private PlayerInput entradaJugador;
+    public static GameManager Instancia { get; private set; }
 
-    [Header("Partida")]
-    [SerializeField] private float tiempoLimite = 120f;
+    [Header("Jugador")]
+    [SerializeField] private Cordura cordura;
+    [SerializeField] private Behaviour[] controlesJugador;
+
+    // Recuerda si el minijuego bloqueó al jugador, para no liberarlo al salir de la pausa
+    private bool jugadorBloqueado;
+
+    [Header("Objetivo")]
+    [SerializeField] private int generadoresNecesarios = 3;
 
     [Header("Interfaz")]
     [SerializeField] private TMP_Text textoVida;
     [SerializeField] private TMP_Text textoTiempo;
-    [SerializeField] private TMP_Text textoEnemigos;
+    [SerializeField] private TMP_Text textoGeneradores;
+    [SerializeField] private GameObject panelPausa;
     [SerializeField] private GameObject panelVictoria;
     [SerializeField] private GameObject panelDerrota;
 
-    private float tiempoRestante;
-    private int totalEnemigos;
-    private int enemigosEliminados;
-    private bool terminado;
+    [Header("Escenas")]
+    [SerializeField] private string escenaMenu = "MenuPrincipal";
 
-    private void OnEnable()
+    public EstadoJuego Estado { get; private set; }
+    public float TiempoJugado { get; private set; }
+    public int GeneradoresActivos { get; private set; }
+    public bool PuedeEscapar => GeneradoresActivos >= generadoresNecesarios;
+    public int GeneradoresNecesarios => generadoresNecesarios;
+
+    void Awake()
     {
-        Enemigo.EnemigoMuerto += EnemigoEliminado;
-        if (vidaJugador != null)
+        Instancia = this;
+    }
+
+    void OnEnable()
+    {
+        if (cordura != null)
         {
-            vidaJugador.VidaCambio += ActualizarVida;
-            vidaJugador.JugadorMuerto += Derrota;
+            cordura.CorduraCambio += ActualizarVida;
+            cordura.JugadorMuerto += Perder;
         }
     }
 
-    private void OnDisable()
+    void OnDisable()
     {
-        Enemigo.EnemigoMuerto -= EnemigoEliminado;
-        if (vidaJugador != null)
+        if (cordura != null)
         {
-            vidaJugador.VidaCambio -= ActualizarVida;
-            vidaJugador.JugadorMuerto -= Derrota;
+            cordura.CorduraCambio -= ActualizarVida;
+            cordura.JugadorMuerto -= Perder;
         }
     }
 
-    private void Start()
+    void Start()
     {
-        Time.timeScale = 1f;
-        tiempoRestante = tiempoLimite;
-        totalEnemigos = FindObjectsByType<Enemigo>().Length;
-
-        if (panelVictoria != null) panelVictoria.SetActive(false);
-        if (panelDerrota != null) panelDerrota.SetActive(false);
-
-        if (vidaJugador != null)
-        {
-            ActualizarVida(vidaJugador.VidaActual, vidaJugador.VidaMaxima);
-        }
-        ActualizarEnemigos();
-        ActualizarTiempo();
-    }
-
-    private void Update()
-    {
-        if (terminado)
-        {
-            return;
-        }
-
-        tiempoRestante -= Time.deltaTime;
+        if (cordura != null)
+            ActualizarVida(cordura.CorduraActual, cordura.CorduraMaxima);
+        ActualizarGeneradores();
         ActualizarTiempo();
 
-        if (tiempoRestante <= 0f)
+        CambiarEstado(EstadoJuego.Jugando);
+    }
+
+    void Update()
+    {
+        switch (Estado)
         {
-            Derrota();
+            case EstadoJuego.Jugando:
+                TiempoJugado += Time.deltaTime;
+                ActualizarTiempo();
+
+                if (Input.GetKeyDown(KeyCode.Escape))
+                    CambiarEstado(EstadoJuego.Pausa);
+
+#if UNITY_EDITOR
+                if (Input.GetKeyDown(KeyCode.G)) RegistrarGenerador();
+                if (Input.GetKeyDown(KeyCode.V)) Escapar();
+#endif
+                break;
+
+            case EstadoJuego.Pausa:
+                if (Input.GetKeyDown(KeyCode.Escape))
+                    CambiarEstado(EstadoJuego.Jugando);
+                break;
         }
     }
 
-    private void EnemigoEliminado()
+    void CambiarEstado(EstadoJuego nuevo)
     {
-        enemigosEliminados++;
-        ActualizarEnemigos();
+        Estado = nuevo;
+        bool jugando = (nuevo == EstadoJuego.Jugando);
 
-        if (enemigosEliminados >= totalEnemigos)
+        MostrarPanel(panelPausa, nuevo == EstadoJuego.Pausa);
+        MostrarPanel(panelVictoria, nuevo == EstadoJuego.Victoria);
+        MostrarPanel(panelDerrota, nuevo == EstadoJuego.Derrota);
+
+        Time.timeScale = jugando ? 1f : 0f;
+
+        foreach (Behaviour control in controlesJugador)
         {
-            Victoria();
-        }
-    }
-
-    private void ActualizarVida(int actual, int maxima)
-    {
-        if (textoVida == null) return;
-        textoVida.text = "Vida: " + actual + " / " + maxima;
-    }
-
-    private void ActualizarTiempo()
-    {
-        if (textoTiempo == null) return;
-        float t = Mathf.Max(0f, tiempoRestante);
-        int minutos = Mathf.FloorToInt(t / 60f);
-        int segundos = Mathf.FloorToInt(t % 60f);
-        textoTiempo.text = "Tiempo: " + minutos.ToString("00") + ":" + segundos.ToString("00");
-    }
-
-    private void ActualizarEnemigos()
-    {
-        if (textoEnemigos == null) return;
-        textoEnemigos.text = "Enemigos: " + enemigosEliminados + " / " + totalEnemigos;
-    }
-
-    private void Victoria()
-    {
-        Terminar(panelVictoria);
-    }
-
-    private void Derrota()
-    {
-        Terminar(panelDerrota);
-    }
-
-    private void Terminar(GameObject panel)
-    {
-        if (terminado)
-        {
-            return;
+            if (control != null) control.enabled = jugando && !jugadorBloqueado;
         }
 
-        terminado = true;
-        if (panel != null) panel.SetActive(true);
-        Time.timeScale = 0f;
+        Cursor.lockState = jugando ? CursorLockMode.Locked : CursorLockMode.None;
+        Cursor.visible = !jugando;
+    }
 
-        if (entradaJugador != null)
-        {
-            entradaJugador.enabled = false;
-        }
-        if (arma != null)
-        {
-            arma.enabled = false;
-        }
+    void MostrarPanel(GameObject panel, bool visible)
+    {
+        if (panel != null) panel.SetActive(visible);
+    }
 
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
+    public void RegistrarGenerador()
+    {
+        if (Estado != EstadoJuego.Jugando) return;
+        GeneradoresActivos = Mathf.Min(GeneradoresActivos + 1, generadoresNecesarios);
+        ActualizarGeneradores();
+    }
+
+    // Activa o desactiva los controles del jugador (movimiento, linterna, interacción y arma)
+    public void BloquearJugador(bool bloquear)
+    {
+        jugadorBloqueado = bloquear;
+        foreach (Behaviour control in controlesJugador)
+            if (control != null) control.enabled = !bloquear;
+    }
+
+    public void Escapar()
+    {
+        if (Estado == EstadoJuego.Jugando && PuedeEscapar)
+            CambiarEstado(EstadoJuego.Victoria);
+    }
+
+    void Perder()
+    {
+        if (Estado == EstadoJuego.Jugando)
+            CambiarEstado(EstadoJuego.Derrota);
+    }
+
+    public void Reanudar()
+    {
+        CambiarEstado(EstadoJuego.Jugando);
     }
 
     public void Reiniciar()
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    public void IrAlMenu()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(escenaMenu);
+    }
+
+    void ActualizarVida(float actual, float maxima)
+    {
+        if (textoVida == null) return;
+        textoVida.text = "Cordura: " + Mathf.CeilToInt(actual) + "%";
+    }
+
+    void ActualizarTiempo()
+    {
+        if (textoTiempo == null) return;
+        int minutos = Mathf.FloorToInt(TiempoJugado / 60f);
+        int segundos = Mathf.FloorToInt(TiempoJugado % 60f);
+        textoTiempo.text = minutos.ToString("00") + ":" + segundos.ToString("00");
+    }
+
+    void ActualizarGeneradores()
+    {
+        if (textoGeneradores == null) return;
+        textoGeneradores.text = "Generadores: " + GeneradoresActivos + " / " + generadoresNecesarios;
     }
 }

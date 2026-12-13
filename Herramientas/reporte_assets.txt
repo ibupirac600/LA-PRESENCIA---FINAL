@@ -1,0 +1,24 @@
+carpeta	usados	MB_usados	sin_usar	MB_sin_usar
+Assets/FlipGameDev	56	47,5	198	345,7
+Assets/JP Environmental Asset Pack	68	154,8	83	189,0
+Assets/Mesh	10	192,6	13	92,0
+Assets/_SVK	12	120,4	12	69,3
+Assets/Blackant Master Studio	21	243,3	30	59,3
+Assets/Abandoned buildings	23	32,1	26	25,9
+Assets/rezus13_assets	8	58,9	5	12,4
+Assets/RetroStyleGames	135	217,5	14	2,7
+Assets/LowPolyWeapons_LITE	6	0,1	11	0,8
+Assets/NikolayFedorov	36	309,8	4	0,2
+Assets/TutorialInfo	2	0,0	2	0,0
+Assets (archivos sueltos)	2	1,9	1	0,0
+Assets/Dark Big Ghosts LITE	47	28,4	0	0,0
+Assets/mixamo	5	54,0	0	0,0
+Assets/Starter Assets	150	91,0	0	0,0
+Assets/Settings	7	0,1	0	0,0
+Assets/Demon Horror Creature with Weapon	33	243,5	0	0,0
+Assets/TextMesh Pro	37	3,8	0	0,0
+Assets/scripts	37	0,1	0	0,0
+Assets/autos	3	8,3	0	0,0
+Assets/Scenes	4	1,1	0	0,0
+Assets/materiales	3	0,0	0	0,0
+Assets/prefabs	9	0,5	0	0,0

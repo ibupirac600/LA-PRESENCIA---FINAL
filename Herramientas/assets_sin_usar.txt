@@ -1,0 +1,399 @@
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_5_AlbedoTransparency.png	3284213
+Assets/Mesh/Materials/Ground_material_albedo.tga	12582956
+Assets/LowPolyWeapons_LITE/Models/Knife_01.fbx	53740
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 1/Grass 1_height.png	2739273
+Assets/Mesh/Materials/Tower_height.tga	4195116
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks_small/Rock_Small_2.mat	4223
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Rockwall_AlbedoTransparency.png	5191826
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG395.png	55331
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_7_Occlusion.png	387087
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Grass_Light.terrainlayer	816
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/NewLayer 4.terrainlayer	727
+Assets/RetroStyleGames/GasStation/Interaction/Audio/Kenney_impact_LICENSE.txt	608
+Assets/Abandoned buildings/Scene/abandoned_buildings.unity	46987
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG405.png	62797
+Assets/_SVK/Packs/Stone_Graves/Grave_c.mat	4395
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/WaterLily/Water_Lily_Mat_Occlusion.png	491398
+Assets/JP Environmental Asset Pack/Materials/Ground Materials/Grass Floor 2.mat	4258
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Road_Lieves_2_Normal.png	7634070
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_11_SpecularSmoothness.png	21252
+Assets/JP Environmental Asset Pack/Scenes/ForestExample.unity	1201031
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/The shed.unity	62009
+Assets/LowPolyWeapons_LITE/Models/Weapon_02.fbx	258588
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_4_SpecularSmoothness.png	21252
+Assets/JP Environmental Asset Pack/Textures/Small Rock 4/Small Rock 4 RFS_DefaultMaterial_MetallicSmoothness.png	2201502
+Assets/JP Environmental Asset Pack/Textures/Small Rock 4/Small Rock 4 RFS_DefaultMaterial_AlbedoTransparency.png	4498788
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_4_Occlusion.png	396366
+Assets/Abandoned buildings/Textures/abandoned_buildings/T_house_aband_D.tga	12582956
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Sand.terrainlayer	808
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Mud_Lieves_1.terrainlayer	817
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Grass_1_Billboard_Normal.png	4754989
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 2/Ground 5_roughness.png	3074540
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_12.fbx	71692
+Assets/JP Environmental Asset Pack/Shaders/How to set up.docx	9232504
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Water/WaterLily.mat	4119
+Assets/LowPolyWeapons_LITE/Scenes/Settings/WeaponsLite.lighting	1751
+Assets/Readme.asset	1144
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_3_AlbedoTransparency.png	2447137
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 2/Ground 2_metallic.png	5129
+Assets/JP Environmental Asset Pack/Prefabs/Small Rock 2.prefab	2755
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Grass.terrainlayer	809
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_7_Normal.png	1631836
+Assets/NikolayFedorov/OldVillage/SurvivalOldHouse01/SurvivalOldHouse01_Demo.unity	14573
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Cliffwall_Normal.png	4922938
+Assets/FlipGameDev/Terrain&GrassPack/Terrain&GrassPack_Documentation_v1_0.pdf	20303317
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Mud_Pebbles_AlbedoTransparency.png	4107282
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 1/Ground 4_baseColor.png	5849865
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_4_Normal.png	1728206
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/NewLayer 1.terrainlayer	727
+Assets/LowPolyWeapons_LITE/Scenes/Settings/URP_WeaponsLite_Renderer.asset	1711
+Assets/Abandoned buildings/Prefab/abandoned_buildings/stove_burned.prefab	5108
+Assets/Abandoned buildings/Textures/abandoned_buildings/T_house_aband_N.tga	12582956
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 2/Ground 5_baseColor.png	6019330
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 3/Ground 3_height.png	3264163
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Sky/Moon.mat	4280
+Assets/TutorialInfo/Icons/URP.png	24069
+Assets/Abandoned buildings/Scene/Cube.mat	4129
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/NewLayer 2.terrainlayer	727
+Assets/_SVK/Packs/Stone_Graves/Grave_c_Normal.tif	21661926
+Assets/Mesh/Materials/Tower_normal.tga	12582956
+Assets/Abandoned buildings/Prefab/abandoned_buildings/house_stairs.prefab	5122
+Assets/JP Environmental Asset Pack/Shaders/DoubleSided.shader	9363
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Mud_Lieves_2.terrainlayer	817
+Assets/RetroStyleGames/GasStation/Materials/M_RSG_Neon_RedCreek.mat	5567
+Assets/Mesh/Materials/Ground_material_metalicSmooth.tga	16777260
+Assets/Abandoned buildings/Meshes/abandoned_buildings/junk_wind_broke.FBX	35408
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_9_Occlusion.png	447044
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_7_SpecularSmoothness.png	21252
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Mud_Leaves_2_Normal.png	8531467
+Assets/NikolayFedorov/OldVillage/SurvivalOldHouse01/SurvivalOldHouse01_DemoSettings.lighting	1992
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Mud_Leaves_1_Normal.png	8525173
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Materials/2-0-composition.tga	16777260
+Assets/JP Environmental Asset Pack/Models/Small Rock 2.FBX	28144
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Bilboard/Grass_6_Bilboard.mat	5939
+Assets/RetroStyleGames/GasStation/Settings/NightSky/M_RSG_Sky_Night_BiRP.mat	1042
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Tree 2.FBX	228960
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/White_Daisies_Bilboard_Normal.png	4814755
+Assets/LowPolyWeapons_LITE/Scenes/LowPolyWeaponsLite_Overview.unity	50572
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_12_SpecularSmoothness.png	21252
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Mud_Leaves_2_AlbedoTransparency.png	4691935
+Assets/Abandoned buildings/Prefab/abandoned_buildings/junk_bridge.prefab	5119
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/Grass_1_Billboard.png	2388530
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 3/Ground 3_roughness.png	3289504
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Road_Lieves_1_Normal.png	7637934
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks_Small/Rock_Small_5.fbx	18028
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_2.prefab	6655
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/Cattail_Bilboard.png	1372480
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/WaterLily/WaterLily_Flower_Opened.prefab	3151
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Grass_Pebbles.terrainlayer	818
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 2/Ground 2_normal.png	11256555
+Assets/Mesh/Materials/Ground_material_Height.tga	4194348
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Meshes/The Shed Elements.fbx	1630140
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Cattail_Bilboard_Normal.png	4503443
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 2/Ground 2_ambientOcclusion.png	4120488
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_2_Normal.png	1494181
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_3.fbx	23644
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/RockSmooth_Normal.png	3316158
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_4_AlbedoTransparency.png	3474284
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG419.png	60076
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG4921.png	83521
+Assets/JP Environmental Asset Pack/Textures/Small Rock 2/Small Rock 2 RFS_DefaultMaterial_Normal.png	5816764
+Assets/JP Environmental Asset Pack/Materials/Terrain Materials/Rock Floor 1.terrainlayer	784
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG4931.png	31385
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Mud.terrainlayer	808
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_9_AlbedoTransparency.png	2763209
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 3/Ground 3_metallic.png	5129
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 1/Ground 4_roughness.png	6870075
+Assets/JP Environmental Asset Pack/Materials/Terrain Materials/Rock Floor 2.terrainlayer	784
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/Pampas_Grass_Bilboard.png	1072053
+Assets/JP Environmental Asset Pack/Textures/Small Rock 2/Small Rock 2 RFS_DefaultMaterial_MetallicSmoothness.png	1435405
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 1/Ground 4_ambientOcclusion.png	4062870
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_2_Mat_Normal.png	927469
+Assets/JP Environmental Asset Pack/Materials/Small Rock 4 Moss/Small Rock 4 Moss.mat	4171
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_3_Mat_Occlusion.png	539362
+Assets/JP Environmental Asset Pack/Materials/Terrain Materials/Grass 2.terrainlayer	779
+Assets/RetroStyleGames/GasStation/Scenes/FreeStore/GasStation_FreeStore_Demo_URP.unity	105074
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_AlbedoTransparency.png	6001051
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_3_Mat_Normal.png	1077750
+Assets/JP Environmental Asset Pack/Models/Foliage 2.FBX	29424
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Tree 3.FBX	220256
+Assets/JP Environmental Asset Pack/Prefabs/Small Rock 4.prefab	2753
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Rockwall_Normal.png	3616896
+Assets/LowPolyWeapons_LITE/Models/BulletLite_02.fbx	31020
+Assets/JP Environmental Asset Pack/Materials/Foliage 1/Foliage 1.mat	4043
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Road_Lieves_2_AlbedoTransparency.png	5623142
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Mud_Leaves_1_AlbedoTransparency.png	4691965
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks_Small/Rock_Small_3.prefab	3190
+Assets/JP Environmental Asset Pack/Materials/Grass/Grass Large.mat	4040
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_Leaves_2_Normal.png	8624724
+Assets/RetroStyleGames/GasStation/Settings/URP/VP_RSG_GasStation_Dusk.asset	4862
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 2/Ground 2_roughness.png	6850145
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_8.mat	4144
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Cliffwall.terrainlayer	836
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG401.png	18336
+Assets/Mesh/Materials/Tower Diffuse.mat	4572
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Rockwall.terrainlayer	812
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_3_Mat_AlbedoTransparency.png	2509575
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Sand_Pabbles_Normal.png	7209565
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Sky/hybrid_sky_layer_2.png	1337341
+Assets/FlipGameDev/Terrain&GrassPack/Art/Shaders/Sky/Moon.shadergraph	86102
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Sand_Pabbles_AlbedoTransparency.png	2265562
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_2_Mat_AlbedoTransparency.png	2046602
+Assets/JP Environmental Asset Pack/Textures/Foliage 1/Foliage 2.png	964265
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/Wild_Lupine_Bilboard.png	1483849
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_9_SpecularSmoothness.png	21252
+Assets/JP Environmental Asset Pack/Models/Small Rock 4.FBX	30704
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rockwall_AlbedoTransparency.mat	3930
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_2_Mat_Occlusion.png	472405
+Assets/Abandoned buildings/Materials/abandoned_buildings/M_stove_burned.mat	4321
+Assets/JP Environmental Asset Pack/Shaders/How to set up.pdf	187560
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Orchid_Bilboard_Normal.png	4470577
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/The shed/ReflectionProbe-0.exr	232317
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_12.mat	4145
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 1/Ground 4_height.png	3094702
+Assets/JP Environmental Asset Pack/Textures/Small Rock 2/Small Rock 2 RFS_DefaultMaterial_AlbedoTransparency.png	2991424
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_1_Mat_Normal.png	870025
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Sky/Stars_Mat.mat	4307
+Assets/JP Environmental Asset Pack/Materials/Foliage 2/Foliage 2.mat	4043
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks_Small/Rock_Small_5.prefab	3190
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Mud_AlbedoTransparency.png	3311792
+Assets/JP Environmental Asset Pack/Textures/Small Rock 3/Small Rock 3 RFS_DefaultMaterial_Normal.png	6186194
+Assets/JP Environmental Asset Pack/Prefabs/Small Rock 3.prefab	2753
+Assets/RetroStyleGames/GasStation/Textures/Shared/T_RSG_Shared_White_E.png	78
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks_Small/Rock_Small_1.fbx	17596
+Assets/Mesh/Ruined Tower.unity	37642
+Assets/JP Environmental Asset Pack/Materials/Small Rock 4/Small Rock 4.mat	4167
+Assets/Abandoned buildings/Prefab/abandoned_buildings/junk_wind_broke.prefab	5131
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/White_Daisies_2_Bilboard.png	2154094
+Assets/RetroStyleGames/GasStation/Scenes/FreeStore/GasStation_FreeStore_Demo_BiRP.unity	588485
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/WaterLily/WaterLily_G2.prefab	80517
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_11.prefab	6662
+Assets/_SVK/Packs/Stone_Graves/Grave_c_AlbedoTransparency.tif	37125960
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/hybrid_sky_layer_cube.fbx	27916
+Assets/RetroStyleGames/GasStation/Scenes/FreeStore/VP_RSG_FreeStore_Night_HDRP.asset	14355
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_5_Mat_Normal.png	1014194
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_4.mat	4218
+Assets/RetroStyleGames/GasStation/Materials/M_RSG_Lamp_Glow.mat	5559
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Bush_Mesh.fbx	18940
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks_Small/Rock_Small_3.fbx	17580
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/MeshBillboard/Grass_6_Billboard_Mesh.prefab	27684
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_1_Mat_AlbedoTransparency.png	1943186
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_2_SpecularSmoothness.png	21252
+Assets/Mesh/Materials/Tower_albedo.tga	12582956
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_3_Normal.png	1077276
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 2/Ground 5_normal.png	8795676
+Assets/Abandoned buildings/Scene/assets_preview.unity	38481
+Assets/Abandoned buildings/Materials/abandoned_buildings/M_grnd_grass.mat	4323
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 2/Ground 2_height.png	3091573
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_7_AlbedoTransparency.png	2659508
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_8_AlbedoTransparency.png	2763267
+Assets/JP Environmental Asset Pack/Materials/Foliage 3/Foliage 3.mat	4042
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Rose_2_Bilboard_Normal.png	4986509
+Assets/NikolayFedorov/OldVillage/SurvivalOldHouse01/SurvivalOldHouse01_Demo/ReflectionProbe-0.exr	166811
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Grass_Flower.terrainlayer	816
+Assets/JP Environmental Asset Pack/Textures/Foliage 1/Foliage 1_NRM.png	2048759
+Assets/LowPolyWeapons_LITE/LowPolyWeaponsLite_2020.3.0_URP_v1.0.unitypackage	418793
+Assets/JP Environmental Asset Pack/Materials/Small Rock 3/Small Rock 3.mat	4164
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_7.mat	4143
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_1_Mat_Occlusion.png	445035
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_8_Normal.png	1481186
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_3_Occlusion.png	163558
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Mud_Normal.png	7895366
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks_Small/Rock_Small_1.prefab	2906
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/WaterLily/WaterLily_G1.prefab	58449
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/White_Daisies_Bilboard.png	1708696
+Assets/JP Environmental Asset Pack/Models/Grass Patch Large.FBX	29536
+Assets/JP Environmental Asset Pack/Materials/Terrain Materials/Grass 3.terrainlayer	779
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_5_Normal.png	1893402
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 3/Ground 3_ambientOcclusion.png	4095979
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 2/Ground 5_ambientOcclusion.png	3838838
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/WaterLily/Water_Lily.fbx	2862860
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Sky/Clouds_Cubemap.png	2217953
+Assets/JP Environmental Asset Pack/Prefabs/Foliage 2.prefab	2748
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Day-Night-Manager.prefab	27613
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Terrain.asset	3960924
+Assets/Abandoned buildings/Meshes/abandoned_buildings/junk_bridge.FBX	32800
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Grass_Lieves_2.terrainlayer	819
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks_Small/Rock_Small_2.prefab	3190
+Assets/JP Environmental Asset Pack/Models/Foliage 3.FBX	32800
+Assets/LowPolyWeapons_LITE/Scenes/Settings/PostProcessing_LowPolyWeaponsLite.asset	6718
+Assets/JP Environmental Asset Pack/Prefabs/Grass Patch Large.prefab	2756
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Cliffwall_AlbedoTransparency.png	5077848
+Assets/RetroStyleGames/GasStation/GasStation_FreeStore_Documentation.md	10984
+Assets/Abandoned buildings/Meshes/abandoned_buildings/house_stairs.FBX	33920
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_5_Mat_Occlusion.png	516143
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_12.prefab	6660
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks_Variation/Rocks_Pile_2.prefab	134791
+Assets/Abandoned buildings/Meshes/abandoned_buildings/house_enter.FBX	39376
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_8.fbx	42076
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Road.terrainlayer	809
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_5_Mat_SpecularSmoothness.png	21252
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG4922.png	65505
+Assets/RetroStyleGames/GasStation/Settings/NightSky/M_RSG_Sky_Night.mat	1037
+Assets/Mesh/Materials/Tower_occlusion.tga	4195116
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_Leaves_2_AlbedoTransparency.png	6007783
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_7.prefab	6665
+Assets/Abandoned buildings/Textures/abandoned_buildings/T_grnd_grass_D.tga	786476
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rockwall_2_AlbedoTransparency.mat	3939
+Assets/LowPolyWeapons_LITE/Scenes/Settings/URP_WeaponsLite.asset	4613
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_8_SpecularSmoothness.png	21252
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_Pebbles_Normal.png	7834448
+Assets/_SVK/Packs/Stone_Graves/Grave_c_MetallicSmoothness.tif	10789106
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/RockSmooth_20x20.terrainlayer	825
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/rose_Bilboard.png	3733021
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/The shedSettings.lighting	1797
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG4923.png	36187
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/NewLayer 3.terrainlayer	727
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 1/Ground 4_normal.png	10724516
+Assets/RetroStyleGames/GasStation/Scenes/FreeStore/M_RSG_FreeStore_Ground.mat	5530
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 2/Ground 5_height.png	3018079
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG4928.png	35077
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_8.prefab	6663
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 1/Grass 1_roughness.png	7944638
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_12_AlbedoTransparency.png	2920956
+Assets/Abandoned buildings/Prefab/abandoned_buildings/house_enter.prefab	5190
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_4.fbx	61644
+Assets/Abandoned buildings/Meshes/abandoned_buildings/birdhouse.FBX	34480
+Assets/JP Environmental Asset Pack/Models/Foliage 1.FBX	31792
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_5_SpecularSmoothness.png	21252
+Assets/JP Environmental Asset Pack/Materials/Ground Materials/Grass Floor 3.mat	4268
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Brake_Ferns_Bilboard_NormaL.png	5254516
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/WaterLily/Water_Lily_Mat_Normal.png	1991327
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_12_Normal.png	1900501
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_2_Occlusion.png	180865
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 2/Ground 2_baseColor.png	5855582
+Assets/FlipGameDev/Terrain&GrassPack/Art/Shaders/HLSL/CustomFogControl.hlsl	836
+Assets/_SVK/Sky/Notices.txt	150
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Materials/2-0-composition.mat	2985
+Assets/JP Environmental Asset Pack/Textures/Foliage 2/Foliage 2_NRM.png	1640521
+Assets/JP Environmental Asset Pack/Textures/Foliage 2/Foliage 2.png	1137634
+Assets/Abandoned buildings/Materials/abandoned_buildings/M_house_aband.mat	4392
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_9.prefab	6660
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_11_AlbedoTransparency.png	2517477
+Assets/JP Environmental Asset Pack/Textures/Small Rock 4/Small Rock 4 Moss RFS_DefaultMaterial_MetallicSmoothness.png	2080087
+Assets/Abandoned buildings/Scene/abandoned_buildingsSettings.lighting	1988
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_3_Mat_SpecularSmoothness.png	21252
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_12_Occlusion.png	442454
+Assets/FlipGameDev/Terrain&GrassPack/Art/Shaders/Sky/SkyboxLayer.shadergraph	86086
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/Dirt 02 seamless.tga	3145772
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Sand_Normal.png	7225003
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks_Variation/Rocks_Pile.prefab	107019
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/WaterLily/WaterLily_Flower_Closed.prefab	3152
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks_small/Rock_Small_5.mat	4150
+Assets/rezus13_assets/House4/Textures/abandoned_shelter_1001_Metallic.png	1328375
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_3_SpecularSmoothness.png	21252
+Assets/Mesh/Materials/Ground_material_normal.tga	12582956
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Pampas_Grass_Bilboard_Normal.png	4589948
+Assets/_SVK/Sky/polyhaven link.txt	42
+Assets/JP Environmental Asset Pack/Materials/Small Rock 2/Small Rock 2.mat	4173
+Assets/TutorialInfo/Layout.wlt	15479
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Road_Lieves_1_AlbedoTransparency.png	5627953
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Brake_Ferns_2_Bilboard_NormaL.png	4958955
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_3.prefab	6658
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Sky/Clouds_Mat.mat	4508
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_9.mat	4144
+Assets/rezus13_assets/House4/Textures/abandoned_shelter_1001_Roughness.png	6846361
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Terrain/TerrainLit.mat	4435
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_5.mat	4218
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/Brake_Ferns_2_Bilboard.png	2039709
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/Rose_2_Bilboard.png	2381200
+Assets/JP Environmental Asset Pack/Textures/Foliage 3/Foliage 3.png	1309240
+Assets/rezus13_assets/House4/Demo.unity	10331
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_11.fbx	45308
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_9.fbx	53260
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_3.mat	4217
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Road_Normal.png	6373510
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/NewLayer.terrainlayer	725
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/WaterLily/Water_Lily_Mat_AlbedoTransparency.png	1343710
+Assets/JP Environmental Asset Pack/Prefabs/Small Rock 4 Moss.prefab	2753
+Assets/Abandoned buildings/Materials/abandoned_buildings/M_house_burned.mat	4206
+Assets/JP Environmental Asset Pack/Textures/Small Rock 3/Small Rock 3 RFS_DefaultMaterial_AlbedoTransparency.png	3157968
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Materials/RedOakBark.mat	2250
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 1/Grass 1_ambientOcclusion.png	3978714
+Assets/JP Environmental Asset Pack/Materials/Ground Materials/Rock Floor 1.mat	4257
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks_small/Rock_Small_3.mat	4224
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_Flower_AlbedoTransparency.png	6211414
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Road_Lieves_2.terrainlayer	819
+Assets/_SVK/Sky/Poly Haven HDRI Licence.pdf	318745
+Assets/RetroStyleGames/GasStation/Scenes/FreeStore/GasStation_FreeStore_Demo_HDRP.unity	698944
+Assets/Abandoned buildings/Prefab/abandoned_buildings/house_aband.prefab	5119
+Assets/rezus13_assets/House4/Textures/abandoned_shelter_1002_Metallic.png	22882
+Assets/JP Environmental Asset Pack/Textures/Small Rock 4/Small Rock 4 Moss RFS_DefaultMaterial_AlbedoTransparency.png	4348607
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Road_AlbedoTransparency.png	5271074
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks_small/Rock_Small_1.mat	4224
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_5_Occlusion.png	221711
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Materials/RedOakBark.tga	786476
+Assets/Abandoned buildings/Prefab/abandoned_buildings/birdhouse.prefab	5113
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 1/Ground 4_metallic.png	5129
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/Orchid_Bilboard.png	970854
+Assets/Mesh/Materials/Ground.mat	4475
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 1/Grass 1_metallic.png	5129
+Assets/LowPolyWeapons_LITE/Prefabs/BulletLite_02.prefab	6597
+Assets/Abandoned buildings/Meshes/abandoned_buildings/house_aband.FBX	66512
+Assets/JP Environmental Asset Pack/Prefabs/Foliage 3.prefab	2754
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_8_Occlusion.png	335872
+Assets/_SVK/Packs/Stone_Graves/Grave_c.fbx	2749200
+Assets/JP Environmental Asset Pack/Textures/Small Rock 3/Small Rock 3 RFS_DefaultMaterial_MetallicSmoothness.png	1496564
+Assets/JP Environmental Asset Pack/Materials/Ground Materials/Grass Floor 1.mat	4306
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Sand_AlbedoTransparency.png	1138947
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/White_Daisies_2_Bilboard_Normal.png	4866404
+Assets/JP Environmental Asset Pack/Models/Small Rock 3.FBX	28400
+Assets/_SVK/Packs/Stone_Graves/TMP_Ground.mat	4117
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/WaterLily/WaterLily_Lief.prefab	5221
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Wild_Lupine_Bilboard_Normal.png	4796901
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_11_Normal.png	1502409
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 3/Ground 3_normal.png	12040718
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/NewLayer.terrainlayer	804
+Assets/JP Environmental Asset Pack/Materials/Ground Materials/Rock Floor 2.mat	4267
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/The shed/LightingData.asset	34349712
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Tree 1.FBX	234624
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_5_Mat_AlbedoTransparency.png	2233703
+Assets/JP Environmental Asset Pack/Textures/Small Rock 4/Small Rock 4 Moss RFS_DefaultMaterial_Normal.png	6658473
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard/Brake_Ferns_Bilboard.png	1839424
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Road_Lieves_1.terrainlayer	820
+Assets/JP Environmental Asset Pack/Textures/Small Rock 4/Small Rock 4 RFS_DefaultMaterial_Normal.png	7008854
+Assets/Abandoned buildings/Textures/abandoned_buildings/T_stove_burned_D.tga	786476
+Assets/JP Environmental Asset Pack/Textures/Ground Rocks 2/Ground 5_metallic.png	5129
+Assets/Mesh/Ruined TowerSettings.lighting	1784
+Assets/LowPolyWeapons_LITE/Materials/LowPolyWeaponsLite_BG.mat	10592
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_Normal.png	7870845
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks_Small/Rock_Small_2.fbx	17580
+Assets/_SVK/_Prefab Library/Grave_c.prefab	8004
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Sky/Moon_Full.png	1727169
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_Light_AlbedoTransparency.png	6213800
+Assets/Mesh/Materials/Tower_metallic.tga	16777260
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_7.fbx	157900
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Sand_Peddles.terrainlayer	816
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/The shed_Profiles/Main Camera Profile.asset	423
+Assets/RetroStyleGames/GasStation/Terrain/Reflections/T_RSG_Reflection_Shop.exr	1432313
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_11.mat	4145
+Assets/rezus13_assets/House4/Textures/abandoned_shelter_1002_Roughness.png	4767205
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Cliffwall_AlbedoTransparency.mat	3932
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_5.fbx	50268
+Assets/JP Environmental Asset Pack/Textures/Ground Grass 3/Ground 3_baseColor.png	6541101
+Assets/Blackant Master Studio/The Shed/The Shed Optimized/Terrain Assets/Textures/grass_PNG4924.png	76016
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_11_Occlusion.png	372861
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_Flower_Normal.png	7957768
+Assets/_SVK/Scenes/Stone_Graves.unity	24028
+Assets/FlipGameDev/Terrain&GrassPack/Terrain_Settings/Terrain_Layers/Mud_Pebbles.terrainlayer	816
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Grass_Pebbles_AlbedoTransparency.png	5977232
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/RockSmooth_AlbedoTransparency.png	5459408
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Rocks/Rock_2.mat	4217
+Assets/FlipGameDev/Terrain&GrassPack/Art/Meshes/Rocks/Rock_2.fbx	23276
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_4.prefab	6647
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_9_Normal.png	1369126
+Assets/Abandoned buildings/Scene/assets_previewSettings.lighting	1983
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Sky/Main_Skybox.mat	2365
+Assets/NikolayFedorov/OldVillage/SurvivalOldHouse01/SurvivalOldHouse01_Demo/LightingData.asset	17777
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/Rocks/Rock_5.prefab	6662
+Assets/_SVK/Sky/Sky_Graveyard.mat	2410
+Assets/JP Environmental Asset Pack/Scenes/Demo.unity	69988
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Terrain_Textures/Mud_Pebbles_Normal.png	7858026
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/WaterLily/Water_Lily_Mat_SpecularSmoothness.png	75218
+Assets/FlipGameDev/Terrain&GrassPack/Art/Materials/Terrain/TerrainLit_Demo.mat	4606
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks/Rock_2_AlbedoTransparency.png	3174987
+Assets/JP Environmental Asset Pack/Textures/Foliage 3/Foliage 3_NRM.png	1813259
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Rocks_Small/Rock_2_Mat_SpecularSmoothness.png	21252
+Assets/FlipGameDev/Terrain&GrassPack/Prefabs/MeshBillboard/Bush_Mesh.prefab	2450
+Assets/JP Environmental Asset Pack/Prefabs/Foliage 1.prefab	2752
+Assets/FlipGameDev/Terrain&GrassPack/Art/Textures/Grass_Billboard_Normal/Rose_Bilboard_Normal.png	5782773
