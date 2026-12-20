@@ -7,6 +7,9 @@ public class MarcadorObjetivo : MonoBehaviour
     [SerializeField] private float distanciaDeteccion = 25f;
     [SerializeField] private float alturaMarcador = 2f;
 
+    // Si está tildado, aparece al verlo (generadores). Si no, espera a que alguien llame a Revelar() (salida)
+    [SerializeField] private bool descubrirAlVerlo = true;
+
     private Camera camara;
     private RectTransform marcador;
     private bool descubierto;
@@ -22,7 +25,7 @@ public class MarcadorObjetivo : MonoBehaviour
         // Mientras no fue descubierto, revisa si el jugador lo está viendo
         if (!descubierto)
         {
-            if (LoEstoyViendo()) Descubrir();
+            if (descubrirAlVerlo && LoEstoyViendo()) Descubrir();
             return;
         }
 
@@ -56,6 +59,12 @@ public class MarcadorObjetivo : MonoBehaviour
     {
         descubierto = true;
         marcador = Instantiate(prefabMarcador, ContenedorMarcadores.Instancia);
+    }
+
+    // Hace aparecer el punto sin necesidad de verlo (la usa el GameManager para la salida)
+    public void Revelar()
+    {
+        if (!descubierto) Descubrir();
     }
 
     // Borra el punto rojo y apaga este script

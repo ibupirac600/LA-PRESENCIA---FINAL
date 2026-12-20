@@ -18,6 +18,12 @@ public class Minijuego : MonoBehaviour
     [SerializeField] private float aceleracion = 1.3f;
 
     // Avisos que reciben los scripts suscriptos (el generador)
+    // Parlante y sonidos de acierto y error
+    [Header("Sonido")]
+    [SerializeField] private AudioSource fuente;
+    [SerializeField] private AudioClip sonidoAcierto;
+    [SerializeField] private AudioClip sonidoError;
+
     public event System.Action Completado;
     public event System.Action Fallado;
     public event System.Action Cancelado;
@@ -85,6 +91,7 @@ public class Minijuego : MonoBehaviour
     {
         aciertos++;
         ActualizarTexto();
+        if (fuente != null) fuente.PlayOneShot(sonidoAcierto);
 
         if (aciertos >= aciertosNecesarios)
         {
@@ -101,6 +108,7 @@ public class Minijuego : MonoBehaviour
     // Avisa el fallo y vuelve todo al principio
     void Fallar()
     {
+        if (fuente != null) fuente.PlayOneShot(sonidoError);
         Fallado?.Invoke();
         Reiniciar();
     }

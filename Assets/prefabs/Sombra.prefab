@@ -171,6 +171,7 @@ MonoBehaviour:
   duracionMaxima: 12
   tiempoParaMorir: 1.5
   alturaCentro: 0.6
-  grito: {fileID: 0}
+  puntosAlMorir: 30
+  grito: {fileID: 8300000, guid: 15aa73bcd8387a740b2e3058caf1c66a, type: 3}
   duracionAparicion: 0.2
   duracionDesvanecer: 1

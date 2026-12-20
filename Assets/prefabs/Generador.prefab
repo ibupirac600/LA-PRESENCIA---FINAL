@@ -379,6 +379,7 @@ GameObject:
   - component: {fileID: 2033185566584783890}
   - component: {fileID: 3669759017733252947}
   - component: {fileID: 1781986261360163599}
+  - component: {fileID: 8359723824243880868}
   m_Layer: 0
   m_Name: Generador
   m_TagString: Untagged
@@ -438,3 +439,24 @@ MonoBehaviour:
   prefabMarcador: {fileID: 8505716624304870101, guid: ce38c6a099abc324797067e7e496b6d2, type: 3}
   distanciaDeteccion: 25
   alturaMarcador: 2
+  descubrirAlVerlo: 1
+--- !u!114 &8359723824243880868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8294640661795675449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77a79c58dcd2b8941995c92b08452a32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnerZombies
+  tiposDeZombie:
+  - {fileID: 6791185984676851211, guid: 732498a93a29e354bb58e9fd01285167, type: 3}
+  - {fileID: 8730539451788349127, guid: 927ce79638f4f9249aab559aac5b341c, type: 3}
+  - {fileID: 1003765678583539643, guid: dbdc26b4984709d478800393bd22a34a, type: 3}
+  cantidad: 2
+  distanciaActivacion: 30
+  radioAparicion: 12
+  distanciaMinimaAlJugador: 8

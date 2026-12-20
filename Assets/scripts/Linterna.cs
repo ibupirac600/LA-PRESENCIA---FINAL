@@ -11,6 +11,10 @@ public class Linterna : MonoBehaviour
     [SerializeField] private float bateriaMaxima = 100f;
     [SerializeField] private float consumoPorSegundo = 2f;
 
+    [Header("Sonido")]
+    [SerializeField] private AudioSource fuente;
+    [SerializeField] private AudioClip sonidoClic;
+
     [Header("Detección")]
     [SerializeField] private LayerMask capasObstaculo = ~0;
 
@@ -53,12 +57,14 @@ public class Linterna : MonoBehaviour
     {
         encendida = true;
         luz.enabled = true;
+        if (fuente != null) fuente.PlayOneShot(sonidoClic);
     }
 
     void Apagar()
     {
         encendida = false;
         luz.enabled = false;
+        if (fuente != null) fuente.PlayOneShot(sonidoClic);
     }
 
     public void Recargar(float cantidad)

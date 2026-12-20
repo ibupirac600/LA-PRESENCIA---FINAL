@@ -1,3 +1,4 @@
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -18,13 +19,28 @@ public class GameManager : MonoBehaviour
     [Header("Objetivo")]
     [SerializeField] private int generadoresNecesarios = 3;
 
+    // Puntos con los que se arranca, los que da encender un generador y los que se pierden por segundo
+    [Header("Puntos")]
+    [SerializeField] private int puntosIniciales = 120;
+    [SerializeField] private int puntosPorGenerador = 1000;
+    [SerializeField] private int puntosPorObjeto = 50;
+    [SerializeField] private float puntosPerdidosPorSegundo = 1f;
+
+    // Acumula las fracciones de punto perdidas hasta juntar un punto entero
+    private float perdidaAcumulada;
+
     [Header("Interfaz")]
     [SerializeField] private TMP_Text textoVida;
     [SerializeField] private TMP_Text textoTiempo;
     [SerializeField] private TMP_Text textoGeneradores;
+    [SerializeField] private TMP_Text textoPuntos;
+    [SerializeField] private TMP_Text textoResultadoVictoria;
+    [SerializeField] private TMP_Text textoResultadoDerrota;
     [SerializeField] private GameObject panelPausa;
     [SerializeField] private GameObject panelVictoria;
     [SerializeField] private GameObject panelDerrota;
+    [SerializeField] private TMP_Text textoAviso;
+    [SerializeField] private MarcadorObjetivo marcadorSalida;
 
     [Header("Escenas")]
     [SerializeField] private string escenaMenu = "MenuPrincipal";
@@ -32,6 +48,7 @@ public class GameManager : MonoBehaviour
     public EstadoJuego Estado { get; private set; }
     public float TiempoJugado { get; private set; }
     public int GeneradoresActivos { get; private set; }
+    public int Puntos { get; private set; }
     public bool PuedeEscapar => GeneradoresActivos >= generadoresNecesarios;
     public int GeneradoresNecesarios => generadoresNecesarios;
 
@@ -47,6 +64,7 @@ public class GameManager : MonoBehaviour
             cordura.CorduraCambio += ActualizarVida;
             cordura.JugadorMuerto += Perder;
         }
+        Enemigo.EnemigoMuerto += SumarPuntos;
     }
 
     void OnDisable()
@@ -56,13 +74,17 @@ public class GameManager : MonoBehaviour
             cordura.CorduraCambio -= ActualizarVida;
             cordura.JugadorMuerto -= Perder;
         }
+        Enemigo.EnemigoMuerto -= SumarPuntos;
     }
 
     void Start()
     {
+        Puntos = puntosIniciales;
+
         if (cordura != null)
             ActualizarVida(cordura.CorduraActual, cordura.CorduraMaxima);
         ActualizarGeneradores();
+        ActualizarPuntos();
         ActualizarTiempo();
 
         CambiarEstado(EstadoJuego.Jugando);
@@ -75,6 +97,7 @@ public class GameManager : MonoBehaviour
             case EstadoJuego.Jugando:
                 TiempoJugado += Time.deltaTime;
                 ActualizarTiempo();
+                PerderPuntosPorTiempo();
 
                 if (Input.GetKeyDown(KeyCode.Escape))
                     CambiarEstado(EstadoJuego.Pausa);
@@ -120,8 +143,64 @@ public class GameManager : MonoBehaviour
     public void RegistrarGenerador()
     {
         if (Estado != EstadoJuego.Jugando) return;
+
+        // Guarda si ya se podía escapar ANTES de sumar este generador
+        bool podiaEscapar = PuedeEscapar;
+
         GeneradoresActivos = Mathf.Min(GeneradoresActivos + 1, generadoresNecesarios);
         ActualizarGeneradores();
+        SumarPuntos(puntosPorGenerador);
+
+        // Si antes no se podía y ahora sí, este fue el último generador
+        if (!podiaEscapar && PuedeEscapar)
+            HabilitarEscape();
+    }
+
+    // Suma puntos y actualiza el HUD (la usan los enemigos, los generadores y la Sombra)
+    public void SumarPuntos(int cantidad)
+    {
+        Puntos += cantidad;
+        ActualizarPuntos();
+    }
+
+    // Suma los puntos por recoger un objeto (pila, fusible, bala, píldora o pistola)
+    public void SumarPuntosPorObjeto()
+    {
+        SumarPuntos(puntosPorObjeto);
+    }
+
+    // Resta puntos con el paso del tiempo (de a uno entero), sin bajar de 0
+    void PerderPuntosPorTiempo()
+    {
+        perdidaAcumulada += puntosPerdidosPorSegundo * Time.deltaTime;
+        if (perdidaAcumulada < 1f) return;
+
+        int aRestar = Mathf.FloorToInt(perdidaAcumulada);
+        perdidaAcumulada -= aRestar;
+        Puntos = Mathf.Max(0, Puntos - aRestar);
+        ActualizarPuntos();
+    }
+
+    // Escribe los puntos en el HUD
+    void ActualizarPuntos()
+    {
+        if (textoPuntos == null) return;
+        textoPuntos.text = "Puntos: " + Puntos;
+    }
+
+    // Muestra el aviso y revela el punto azul de la salida
+    void HabilitarEscape()
+    {
+        if (marcadorSalida != null) marcadorSalida.Revelar();
+        if (textoAviso != null) StartCoroutine(MostrarAviso("Los generadores están encendidos. ¡ESCAPÁ!", 5f));
+    }
+
+    // Escribe el mensaje, espera unos segundos y lo borra
+    IEnumerator MostrarAviso(string mensaje, float duracion)
+    {
+        textoAviso.text = mensaje;
+        yield return new WaitForSeconds(duracion);
+        textoAviso.text = "";
     }
 
     // Activa o desactiva los controles del jugador (movimiento, linterna, interacción y arma)
@@ -135,13 +214,57 @@ public class GameManager : MonoBehaviour
     public void Escapar()
     {
         if (Estado == EstadoJuego.Jugando && PuedeEscapar)
+        {
             CambiarEstado(EstadoJuego.Victoria);
+            TerminarPartida(true);
+        }
     }
 
     void Perder()
     {
         if (Estado == EstadoJuego.Jugando)
+        {
             CambiarEstado(EstadoJuego.Derrota);
+            TerminarPartida(false);
+        }
+    }
+
+    // Compara con lo guardado, guarda si se superó y muestra el resultado en el panel
+    void TerminarPartida(bool gano)
+    {
+        int recordAnterior = PlayerPrefs.GetInt(ClavesGuardado.MejorPuntaje, 0);
+        bool nuevoRecord = Puntos > recordAnterior;
+        if (nuevoRecord)
+            PlayerPrefs.SetInt(ClavesGuardado.MejorPuntaje, Puntos);
+
+        bool nuevoTiempo = false;
+        if (gano)
+        {
+            float mejorTiempo = PlayerPrefs.GetFloat(ClavesGuardado.MejorTiempo, float.MaxValue);
+            if (TiempoJugado < mejorTiempo)
+            {
+                PlayerPrefs.SetFloat(ClavesGuardado.MejorTiempo, TiempoJugado);
+                nuevoTiempo = true;
+            }
+        }
+
+        PlayerPrefs.Save();
+
+        TMP_Text texto = gano ? textoResultadoVictoria : textoResultadoDerrota;
+        if (texto == null) return;
+
+        string resultado = "Puntos: " + Puntos + "\nRécord: " + Mathf.Max(Puntos, recordAnterior);
+        if (gano) resultado += "\nTiempo: " + FormatoTiempo(TiempoJugado);
+        if (nuevoRecord) resultado += "\n<color=#FFD21F>¡NUEVO RÉCORD!</color>";
+        else if (nuevoTiempo) resultado += "\n<color=#FFD21F>¡MEJOR TIEMPO!</color>";
+
+        texto.text = resultado;
+    }
+
+    // Convierte segundos en "mm:ss"
+    string FormatoTiempo(float segundos)
+    {
+        return Mathf.FloorToInt(segundos / 60f).ToString("00") + ":" + Mathf.FloorToInt(segundos % 60f).ToString("00");
     }
 
     public void Reanudar()

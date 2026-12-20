@@ -17,6 +17,7 @@ public class PistolaRecogible : MonoBehaviour, IInteractuable
     public void Interactuar(GameObject jugador)
     {
         arma.RecogerPistola();
+        if (GameManager.Instancia != null) GameManager.Instancia.SumarPuntosPorObjeto();
         Destroy(gameObject);
     }
 }

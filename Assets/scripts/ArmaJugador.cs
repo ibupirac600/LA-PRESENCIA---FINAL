@@ -15,6 +15,14 @@ public class ArmaJugador : MonoBehaviour
     [SerializeField] private float tiempoRecarga = 1.5f;
     [SerializeField] private float alcance = 100f;
 
+    // Parlante y sonido del disparo
+    [Header("Sonido")]
+    [SerializeField] private AudioSource fuente;
+    [SerializeField] private AudioClip sonidoDisparo;
+
+    // Si está tildado, el jugador empieza la partida con la pistola en la mano
+    [SerializeField] private bool empezarConArma = true;
+
     // Estado del arma
     private bool tieneArma;
     private bool cargada;
@@ -33,6 +41,8 @@ public class ArmaJugador : MonoBehaviour
         cuerpoJugador = FindAnyObjectByType<CharacterController>();
         pistolaEnMano.SetActive(false);
         ActualizarTexto();
+
+        if (empezarConArma) RecogerPistola();
     }
 
     // Clic izquierdo: dispara si tenemos el arma y está cargada
@@ -71,6 +81,7 @@ public class ArmaJugador : MonoBehaviour
     void Disparar()
     {
         cargada = false;
+        if (fuente != null) fuente.PlayOneShot(sonidoDisparo);
 
         Vector3 objetivo = transform.position + transform.forward * alcance;
         if (Physics.Raycast(transform.position, transform.forward, out RaycastHit golpe, alcance, ~0, QueryTriggerInteraction.Ignore))

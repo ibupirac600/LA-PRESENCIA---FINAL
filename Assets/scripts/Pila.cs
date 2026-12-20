@@ -12,6 +12,7 @@ public class Pila : MonoBehaviour, IInteractuable
         if (linterna == null) return;   
 
         linterna.Recargar(cantidadBateria);
+        if (GameManager.Instancia != null) GameManager.Instancia.SumarPuntosPorObjeto();
         Destroy(gameObject);           
     }
 }

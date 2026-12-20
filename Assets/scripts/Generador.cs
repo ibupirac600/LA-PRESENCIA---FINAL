@@ -16,6 +16,9 @@ public class Generador : MonoBehaviour, IInteractuable
     [SerializeField] private int danioPorFallo = 5;
 
     private EstadoGenerador estado = EstadoGenerador.Apagado;
+
+    // Permite que otros scripts pregunten si ya está encendido
+    public bool Encendido => estado == EstadoGenerador.Encendido;
     private Minijuego minijuego;
     private Cordura cordura;
 

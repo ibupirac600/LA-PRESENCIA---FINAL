@@ -21,6 +21,10 @@ public class Sombra : MonoBehaviour
     [SerializeField] private float tiempoParaMorir = 1f;
     [SerializeField] private float alturaCentro = 0.6f;
 
+    // Puntos que da eliminarla con la linterna
+    [Header("Puntos")]
+    [SerializeField] private int puntosAlMorir = 300;
+
     // Sonido y duración de las animaciones
     [Header("Efectos")]
     [SerializeField] private AudioClip grito;
@@ -108,7 +112,10 @@ public class Sombra : MonoBehaviour
             transform.localScale = Vector3.Lerp(escalaOriginal, escalaOriginal * 0.4f, tiempoIluminada / tiempoParaMorir);
 
             if (tiempoIluminada >= tiempoParaMorir)
+            {
+                if (GameManager.Instancia != null) GameManager.Instancia.SumarPuntos(puntosAlMorir);
                 StartCoroutine(Desvanecer());
+            }
         }
         else
         {
